@@ -1,0 +1,212 @@
+[
+  {
+    "german": "Hund",
+    "meaning": "dog",
+    "section": "objects",
+    "category": "animals"
+  },
+  {
+    "german": "Katze",
+    "meaning": "cat",
+    "section": "objects",
+    "category": "animals"
+  },
+  {
+    "german": "Vogel",
+    "meaning": "bird",
+    "section": "objects",
+    "category": "animals"
+  },
+  {
+    "german": "Baum",
+    "meaning": "tree",
+    "section": "objects",
+    "category": "nature"
+  },
+  {
+    "german": "Blume",
+    "meaning": "flower",
+    "section": "objects",
+    "category": "nature"
+  },
+  {
+    "german": "Auto",
+    "meaning": "car",
+    "section": "objects",
+    "category": "transport"
+  },
+  {
+    "german": "Fahrrad",
+    "meaning": "bicycle",
+    "section": "objects",
+    "category": "transport"
+  },
+  {
+    "german": "Haus",
+    "meaning": "house",
+    "section": "objects",
+    "category": "household"
+  },
+  {
+    "german": "Tisch",
+    "meaning": "table",
+    "section": "objects",
+    "category": "household"
+  },
+  {
+    "german": "Apfel",
+    "meaning": "apple",
+    "section": "objects",
+    "category": "food"
+  },
+  {
+    "german": "Brot",
+    "meaning": "bread",
+    "section": "objects",
+    "category": "food"
+  },
+  {
+    "german": "Wasser",
+    "meaning": "water",
+    "section": "objects",
+    "category": "food"
+  },
+  {
+    "german": "essen",
+    "meaning": "eat",
+    "section": "actions",
+    "category": "basic_verbs"
+  },
+  {
+    "german": "trinken",
+    "meaning": "drink",
+    "section": "actions",
+    "category": "basic_verbs"
+  },
+  {
+    "german": "schlafen",
+    "meaning": "sleep",
+    "section": "actions",
+    "category": "daily_actions"
+  },
+  {
+    "german": "arbeiten",
+    "meaning": "work",
+    "section": "actions",
+    "category": "daily_actions"
+  },
+  {
+    "german": "laufen",
+    "meaning": "run",
+    "section": "actions",
+    "category": "movements"
+  },
+  {
+    "german": "springen",
+    "meaning": "jump",
+    "section": "actions",
+    "category": "movements"
+  },
+  {
+    "german": "rot",
+    "meaning": "red",
+    "section": "descriptions",
+    "category": "colors"
+  },
+  {
+    "german": "blau",
+    "meaning": "blue",
+    "section": "descriptions",
+    "category": "colors"
+  },
+  {
+    "german": "grün",
+    "meaning": "green",
+    "section": "descriptions",
+    "category": "colors"
+  },
+  {
+    "german": "groß",
+    "meaning": "big",
+    "section": "descriptions",
+    "category": "adjectives"
+  },
+  {
+    "german": "klein",
+    "meaning": "small",
+    "section": "descriptions",
+    "category": "adjectives"
+  },
+  {
+    "german": "schön",
+    "meaning": "beautiful",
+    "section": "descriptions",
+    "category": "adjectives"
+  },
+  {
+    "german": "Guten Morgen",
+    "meaning": "good morning",
+    "section": "communication",
+    "category": "greetings"
+  },
+  {
+    "german": "Guten Tag",
+    "meaning": "good day",
+    "section": "communication",
+    "category": "greetings"
+  },
+  {
+    "german": "Auf Wiedersehen",
+    "meaning": "goodbye",
+    "section": "communication",
+    "category": "greetings"
+  },
+  {
+    "german": "Danke",
+    "meaning": "thank you",
+    "section": "communication",
+    "category": "common_phrases"
+  },
+  {
+    "german": "Bitte",
+    "meaning": "please",
+    "section": "communication",
+    "category": "common_phrases"
+  },
+  {
+    "german": "Entschuldigung",
+    "meaning": "excuse me",
+    "section": "communication",
+    "category": "common_phrases"
+  },
+  {
+    "german": "eins",
+    "meaning": "one",
+    "section": "time_numbers",
+    "category": "numbers"
+  },
+  {
+    "german": "zwei",
+    "meaning": "two",
+    "section": "time_numbers",
+    "category": "numbers"
+  },
+  {
+    "german": "drei",
+    "meaning": "three",
+    "section": "time_numbers",
+    "category": "numbers"
+  },
+  {
+    "german": "heute",
+    "meaning": "today",
+    "section": "time_numbers",
+    "category": "time"
+  },
+  {
+    "german": "morgen",
+    "meaning": "tomorrow",
+    "section": "time_numbers",
+    "category": "time"
+  }
+]
